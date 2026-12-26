@@ -58,3 +58,17 @@ The love story stopped at 81s when the weekly limit ran out — a live example o
 ---
 
 *This is a personal observation log, not official documentation. Limits may change.*
+
+
+## Reporting a New Limit
+
+Hit a limit that is not listed here? Open an issue using this template so the observation is easy to verify and merge into the log:
+
+```markdown
+**What I tried:** (task, tool or model, approximate size/length)
+**What happened:** (exact error or behavior, how many attempts before it stopped)
+**When:** (date and time, and whether it reset — for example, next day or next week)
+**Workaround:** (what helped, or "none found yet")
+```
+
+Please remove private details (account names, file contents, API keys) before posting. One limit per issue keeps the log searchable.
