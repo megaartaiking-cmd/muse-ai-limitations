@@ -72,3 +72,14 @@ Hit a limit that is not listed here? Open an issue using this template so the ob
 ```
 
 Please remove private details (account names, file contents, API keys) before posting. One limit per issue keeps the log searchable.
+
+
+## Planning a Week of Clips: A Worked Budget
+
+Using the observed caps above (about 54 clips/day, 180–200/week, 6 per message, ~10 seconds each), a sustainable week looks like this:
+
+- **Pace:** plan ~25 clips a day, not 54. That is 175 for the week, safely under the weekly cap, with a small buffer for retakes.
+- **Rounds:** at 6 videos per message, 25 clips is 5 messages (6+6+6+6+1) — write all five prompt batches before you start generating.
+- **Runtime:** 25 clips × ~10 seconds ≈ 4 minutes of raw footage a day, so a 160-second film needs roughly 16 good clips plus spares for consistency drift.
+- **Reserve:** hold back about 10 clips for the final scenes and fixes; spending the whole budget on opening shots is how projects stall at 81s of 160s.
+- **Track it:** log clips used each day in your resume file, because the rolling 24-hour window makes "how many do I have left?" hard to guess.
